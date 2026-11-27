@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitz SHOP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <nav class="navbar">
+        <div class="logo">Sitz SHOP</div>
+
+        <ul class="menu-item">
+            <li><a href="#">Home</a></li>
+            <li><a href="#menus">Product</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#cart">Cart (<span id="cartCount">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    
+    <header>
+        <h1>Product Collection</h1>
+        <p>Find your favorite products here!</p>
+    </header>
+
+    
+    
+<h2>Product</h2>
+
+
+<input 
+    type="text" 
+    id="searchInput" 
+    placeholder="Search your favorite product..."
+>
+
+<p id="responseStatus">Loading...</p>
+
+<div id="menus"></div>
+
+    
+    <section id="cart">
+        <h2>My Shopping Cart</h2>
+
+        <div id="cartItems">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <h3>Total: $<span id="totalPrice">0.00</span></h3>
+
+        <button id="checkoutBtn" onclick="checkout()">
+            Checkout / Pesan
+        </button>
+    </section>
+
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Welcome to Sitz SHOP. Your favorite online store!</p>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2026 Sitz SHOP. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
